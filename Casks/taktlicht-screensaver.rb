@@ -1,6 +1,6 @@
 cask "taktlicht-screensaver" do
-  version "0.0.3"
-  sha256 "0126770a12a6d2f7b40430333f3ae25e26f5e741e9b8c4cb77453d291c47a78c"
+  version "0.1.3"
+  sha256 "aebf1eba12a6086cfb74f9e6d86758833c4c5888fbbf6a21792fedaa41b45dde"
 
   url "https://github.com/waschmittel/taktlicht/releases/download/v#{version}/Taktlicht-macos-appex-arm64-#{version}.app.zip"
   name "Taktlicht (App + Screen Saver)"

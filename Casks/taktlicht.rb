@@ -1,6 +1,6 @@
 cask "taktlicht" do
-  version "0.0.3"
-  sha256 "b7dcca9a75ecde6f5d7043589412069d2bc380514c176a855ad2dd07acf97ead"
+  version "0.1.3"
+  sha256 "bf1a2da30cb998adc093ad622a864b43e04be1c52eebdad48d621196a1a898d3"
 
   url "https://github.com/waschmittel/taktlicht/releases/download/v#{version}/Taktlicht-macos-standalone-arm64-#{version}.app.zip"
   name "Taktlicht"
